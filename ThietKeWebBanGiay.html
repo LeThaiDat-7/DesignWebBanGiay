@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Sale Mùa Xuân</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eee;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: yellow;
+            text-shadow: 2px 2px 0 black;
+            font-size: 50px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 50px;
+        }
+
+        .product {
+            text-align: center;
+            width: 40%;
+            position: relative;
+        }
+
+        .product img {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .discount {
+            position: absolute;
+            top: -20px;
+            right: 20px;
+            background: #bbb;
+            color: blue;
+            padding: 20px;
+            font-size: 20px;
+        }
+
+        .name {
+            background: #d19090;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .price {
+            color: orange;
+            font-size: 40px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>SALE MÙA XUÂN</h1>
+
+    <div class="container">
+        
+        <!-- Sản phẩm 1 -->
+        <div class="product">
+            <div class="discount">15%</div>
+            <img src="giay-den.png" alt="Giày da">
+            <div class="name">
+                Giày da nam Oxford Captoe - Màu đen F63540
+            </div>
+            <div class="price">1,255,000 đ</div>
+        </div>
+
+        <!-- Sản phẩm 2 -->
+        <div class="product">
+            <div class="discount">20%</div>
+            <img src="giay-xanh.png" alt="Giày thể thao">
+            <div class="name">
+                Giày thời trang thể thao nam X-Game Shoes ANTA 24C8012-2
+            </div>
+            <div class="price">756,000 đ</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
